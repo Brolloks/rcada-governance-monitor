@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "network": "mainnet",
+  "label": "RCADA",
+  "drep_id": "drep1yf7kjx5rlyuyzxkr4dzyccdfs8tesh29amrtcpyplu3asnqjgmdz3",
+  "pool_id": "pool1p82vmqednsalje23mpnz9u3qt9ruj79xu83mr6p8t93fw5fcu3y",
+  "historical_control": {
+    "vote_tx_hash": "0c30909e7ca93bd5aa1f7a45d67e35abb87c0aca5b8e798c3754a133f949b485",
+    "vote": "Abstain"
+  },
+  "freshness_hours": 26,
+  "max_tip_age_seconds": 600
+}
