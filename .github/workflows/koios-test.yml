@@ -1,0 +1,115 @@
+name: Koios connectivity test
+
+on:
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Probe public Cardano mainnet API
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import json
+          import time
+          from urllib.request import Request, urlopen
+          from urllib.parse import urlencode
+          from datetime import datetime, timezone
+
+          BASE = "https://api.koios.rest/api/v1/"
+          DREP = "drep1yf7kjx5rlyuyzxkr4dzyccdfs8tesh29amrtcpyplu3asnqjgmdz3"
+          LEGACY = "drep104534qle8pq34satg3xxr2vp67v9630wc67qfq0ly0vycfrx5l3"
+          POOL = "pool1p82vmqednsalje23mpnz9u3qt9ruj79xu83mr6p8t93fw5fcu3y"
+          CONTROL = "0c30909e7ca93bd5aa1f7a45d67e35abb87c0aca5b8e798c3754a133f949b485"
+          failures = []
+
+          def probe(label, endpoint, params=None, body=None, required=(),
+                    nonempty=False, check=None, sample=()):
+              try:
+                  url = BASE + endpoint
+                  if params:
+                      url += "?" + urlencode(params)
+                  headers = {"Accept": "application/json", "User-Agent": "RCADA-governance-monitor/0.1"}
+                  payload = None
+                  if body is not None:
+                      headers["Content-Type"] = "application/json"
+                      payload = json.dumps(body).encode("utf-8")
+                  req = Request(url, data=payload, headers=headers)
+                  with urlopen(req, timeout=25) as response:
+                      raw = response.read(10_000_001)
+                      print(f"{label}: HTTP {response.status}; Content-Range={response.headers.get('Content-Range')}")
+                  if len(raw) > 10_000_000:
+                      raise ValueError("Response exceeds diagnostic size limit")
+                  rows = json.loads(raw)
+                  if not isinstance(rows, list) or not all(isinstance(row, dict) for row in rows):
+                      raise ValueError("Expected a JSON array of objects")
+                  print(f"{label}: sample row count={len(rows)}")
+                  if nonempty and not rows:
+                      raise ValueError("Expected at least one row")
+                  if rows:
+                      print("Fields: " + json.dumps(sorted(rows[0])))
+                      for row in rows:
+                          missing = set(required) - row.keys()
+                          if missing:
+                              raise ValueError("Missing fields: " + repr(sorted(missing)))
+                      if sample:
+                          print("Sample: " + json.dumps([{k: row.get(k) for k in sample} for row in rows[:3]]))
+                  if check:
+                      check(rows)
+                  print(f"PASS: {label}")
+              except Exception as exc:
+                  failures.append(label)
+                  print(f"FAIL: {label}: {type(exc).__name__}: {exc!r}")
+              finally:
+                  time.sleep(1)
+
+          def tip_check(rows):
+              age = time.time() - float(rows[0]["block_time"])
+              print(f"Chain tip age: {age:.0f} seconds")
+              if not -60 <= age <= 600:
+                  raise ValueError("Chain tip outside proposed freshness tolerance")
+
+          def identity_check(rows):
+              if not any(r.get("drep_id") in (DREP, LEGACY) for r in rows):
+                  raise ValueError("Returned DRep identity does not match RCADA")
+
+          def voter_check(expected):
+              def validate(rows):
+                  if any(r["voter_id"] not in expected for r in rows):
+                      raise ValueError("Unexpected voter ID in filtered results")
+                  if any(r["vote"] not in ("Yes", "No", "Abstain") for r in rows):
+                      raise ValueError("Unexpected vote value")
+              return validate
+
+          def control_check(rows):
+              voter_check((DREP, LEGACY))(rows)
+              if not any(r["vote_tx_hash"] == CONTROL and r["vote"] == "Abstain" for r in rows):
+                  raise ValueError("Historical Abstain control not found")
+
+          print("Diagnostic started: " + datetime.now(timezone.utc).isoformat())
+          probe("Chain tip", "tip", required=("epoch_no", "block_time"), nonempty=True,
+                check=tip_check, sample=("epoch_no", "block_time", "hash"))
+          probe("Governance proposals", "proposal_list", {"limit": 10, "order": "block_time.desc"},
+                required=("proposal_id", "proposal_tx_hash", "proposal_index"), nonempty=True,
+                sample=("proposal_id", "proposal_type", "proposed_epoch", "expiration", "ratified_epoch", "enacted_epoch"))
+          probe("DRep identity", "drep_info", body={"_drep_ids": [DREP]},
+                required=("drep_id",), nonempty=True, check=identity_check,
+                sample=("drep_id", "registered", "active", "expires_epoch_no"))
+          vote_fields = ("proposal_id", "voter_id", "voter_role", "vote", "vote_tx_hash", "block_time")
+          probe("RCADA DRep vote sample", "vote_list", {"voter_id": "eq." + DREP, "limit": 10, "order": "block_time.desc"},
+                required=vote_fields, nonempty=True, check=voter_check((DREP,)), sample=vote_fields)
+          probe("RCADA SPO vote sample", "vote_list", {"voter_id": "eq." + POOL, "limit": 10, "order": "block_time.desc"},
+                required=vote_fields, check=voter_check((POOL,)), sample=vote_fields)
+          probe("Historical DRep Abstain control", "vote_list",
+                {"voter_id": "eq." + DREP, "vote_tx_hash": "eq." + CONTROL, "limit": 10},
+                required=vote_fields, nonempty=True, check=control_check, sample=vote_fields)
+          print("Diagnostic only: sampled responses, not a complete vote reconciliation.")
+          if failures:
+              print("Failed checks: " + ", ".join(failures))
+              raise SystemExit(1)
+          print("All diagnostic checks passed. An empty SPO sample is not proof of complete vote history.")
+          PY
