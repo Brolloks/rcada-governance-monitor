@@ -1,0 +1,1304 @@
+{
+  "schema_version": 1,
+  "network": "mainnet",
+  "generated_at_utc": "2026-12-09T21:15:43+00:00",
+  "block_hash": "1a1bd67ad58b756090c1992cbde4c7a50e07d662dea3af7847f5f4177b5e5928",
+  "actions": [
+    {
+      "proposal_id": "gov_action1q0m8z7glm9cprucwf44hdjdfra8khnakpm3hu5ueh929hvljw4aqqzuxfxz",
+      "lifecycle": "enacted",
+      "ratified_epoch": 597,
+      "enacted_epoch": 598,
+      "dropped_epoch": null,
+      "expired_epoch": null
+    },
+    {
+      "proposal_id": "gov_action1pvv5wmjqhwa4u85vu9f4ydmzu2mgt8n7et967ph2urhx53r70xusqnmm525",
+      "lifecycle": "enacted",
+      "ratified_epoch": 536,
+      "enacted_epoch": 537,
+      "dropped_epoch": null,
+      "expired_epoch": null
+    },
+    {
+      "proposal_id": "gov_action1pv7g8d0x9f3kqw2gcfrmgl8aqy38jat05wx0wwcvdsvuuclss6xqqhpzemv",
+      "lifecycle": "expired",
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": 638,
+      "expired_epoch": 637
+    },
+    {
+      "proposal_id": "gov_action1pa6a6yd7pdaxed9nqkshtvtu7jmqe5c8cpf0ej4lnatjj588qkpsq2x2sz2",
+      "lifecycle": "expired",
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": 647,
+      "expired_epoch": 646
+    },
+    {
+      "proposal_id": "gov_action1znt2fr0chyye50nj0cdld2dvdjg3xsdfvq0fr37n43uehlvfkqdsqjnuq3n",
+      "lifecycle": "expired",
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": 670,
+      "expired_epoch": 669
+    },
+    {
+      "proposal_id": "gov_action1zhuz5djmmmjg8f9s8pe6grfc98xg3szglums8cgm6qwancp4eytqqmpu0pr",
+      "lifecycle": "expired",
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": 515,
+      "expired_epoch": 514
+    },
+    {
+      "proposal_id": "gov_action1zljrlljt9cxlz7ra2nep43nxg0r54wcnrgexyuhuam9ah0ws607qq2vcg4x",
+      "lifecycle": "enacted",
+      "ratified_epoch": 640,
+      "enacted_epoch": 641,
+      "dropped_epoch": null,
+      "expired_epoch": null
+    },
+    {
+      "proposal_id": "gov_action1r44w54hx553mz0sr4cc07f8tlxzj2sa57l2pt3l9pa2ldw42fc7sq5q3rtn",
+      "lifecycle": "expired",
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": 581,
+      "expired_epoch": 580
+    },
+    {
+      "proposal_id": "gov_action1ypajyms3pcfmkx93r87dxy6jpc8u6pst90ylhxj7t0rwjj43puasq0x9jrw",
+      "lifecycle": "expired",
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": 582,
+      "expired_epoch": 581
+    },
+    {
+      "proposal_id": "gov_action193leqzml768nz7nmpepzx822a5mzyanqhtewaxjtul5gp6uhwvfsqgl2qg0",
+      "lifecycle": "enacted",
+      "ratified_epoch": 575,
+      "enacted_epoch": 576,
+      "dropped_epoch": null,
+      "expired_epoch": null
+    },
+    {
+      "proposal_id": "gov_action19uhuy5uame2s60yrh6n8cyds8ps5q7tkh05dqlzmpcfy429p9w4qq5ll3g0",
+      "lifecycle": "enacted",
+      "ratified_epoch": 620,
+      "enacted_epoch": 621,
+      "dropped_epoch": null,
+      "expired_epoch": null
+    },
+    {
+      "proposal_id": "gov_action19apfhh339syqd0gkrxw6zr6pghdfspckr6vagjrpwnr0hx53lxpsq637y3t",
+      "lifecycle": "expired",
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": 649,
+      "expired_epoch": 648
+    },
+    {
+      "proposal_id": "gov_action19avrmrhm0gqa4qwlgvh4vxj6nwe02ay42h828cva2zt6n0asddfqqtgph5d",
+      "lifecycle": "expired",
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": 636,
+      "expired_epoch": 635
+    },
+    {
+      "proposal_id": "gov_action1xg69v73lfzkwyhhuz583x6geyc2ewn3r96sxuqj3wqvrrk0yfpksqqa63yc",
+      "lifecycle": "expired",
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": 648,
+      "expired_epoch": 647
+    },
+    {
+      "proposal_id": "gov_action1x2zm0lgd59kjrc9clzgscdlh0ct62l8llr638h6t4a5jj4yqzzyqq2dgc7q",
+      "lifecycle": "expired",
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": 598,
+      "expired_epoch": 597
+    },
+    {
+      "proposal_id": "gov_action1xk6yrz0tg72a2a63ytd99gapz46nlqlavckarleqt6nr8lyekd8qqp0ga3d",
+      "lifecycle": "expired",
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": 647,
+      "expired_epoch": 646
+    },
+    {
+      "proposal_id": "gov_action18fd7jwa06fksmwumlcvlft8v4guvaa672qsp6xgenekvs4kmvcqsq8cqks4",
+      "lifecycle": "expired",
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": 609,
+      "expired_epoch": 608
+    },
+    {
+      "proposal_id": "gov_action18nefry4qacd80xzs2srjahxm2e4vz3c8wvrr03rrtk8mdqfuknysq66459t",
+      "lifecycle": "enacted",
+      "ratified_epoch": 575,
+      "enacted_epoch": 576,
+      "dropped_epoch": null,
+      "expired_epoch": null
+    },
+    {
+      "proposal_id": "gov_action18u8lpkzge2csxe3plynn9lh4agwtv3nrqkyfwalwj4ykjv7l68jqqzmul9z",
+      "lifecycle": "enacted",
+      "ratified_epoch": 634,
+      "enacted_epoch": 635,
+      "dropped_epoch": null,
+      "expired_epoch": null
+    },
+    {
+      "proposal_id": "gov_action18a9sytyez02jl8ee4ryz5xu7heg587m5tu6nr7fkd3ex30umnnjqq27e7ey",
+      "lifecycle": "expired",
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": 641,
+      "expired_epoch": 640
+    },
+    {
+      "proposal_id": "gov_action1gxxltxr02p28a398p8c6t08xhpg82wkkv9xgwvuxkly48lhgf20sqlkl2l8",
+      "lifecycle": "expired",
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": 662,
+      "expired_epoch": 661
+    },
+    {
+      "proposal_id": "gov_action1ggr2uz7prwn5l84cdn2krwngfez0p7wluy4u3u3ez9pz5ls2whesqnsjly8",
+      "lifecycle": "enacted",
+      "ratified_epoch": 634,
+      "enacted_epoch": 635,
+      "dropped_epoch": null,
+      "expired_epoch": null
+    },
+    {
+      "proposal_id": "gov_action1guz68e8zkwphcdc8wnp40cclkv92qgnel7xnffmsmp2ljp09qtwqq596k4c",
+      "lifecycle": "expired",
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": 637,
+      "expired_epoch": 636
+    },
+    {
+      "proposal_id": "gov_action1g7sw0f8e8qa34lppj2erksvzf4j6e9udwaq6efslc8apdqeazygsq2spyyt",
+      "lifecycle": "enacted",
+      "ratified_epoch": 580,
+      "enacted_epoch": 581,
+      "dropped_epoch": null,
+      "expired_epoch": null
+    },
+    {
+      "proposal_id": "gov_action1fpqwxp2kxvnntr8hpkh9q9djm78ccdww7qlhg5safugh4stmcwzqql5lauu",
+      "lifecycle": "expired",
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": 564,
+      "expired_epoch": 563
+    },
+    {
+      "proposal_id": "gov_action1fzatpjn3e3r09mjzzfptznef9wxg8q4a5uraq04xvfjyhmfzhzfsqqgfc9h",
+      "lifecycle": "expired",
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": 652,
+      "expired_epoch": 651
+    },
+    {
+      "proposal_id": "gov_action1f9da8n2yaf4updxzmwc7fnw8ug2gwnpvqays5n3yw6nz0mu3z2qqq6ggge9",
+      "lifecycle": "expired",
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": 577,
+      "expired_epoch": 576
+    },
+    {
+      "proposal_id": "gov_action1fvgw27fjpr9c7g582mszzyez0jgkqgjgatzdnyngrg8wwc9kcn3qqxtz8r7",
+      "lifecycle": "expired",
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": 615,
+      "expired_epoch": 614
+    },
+    {
+      "proposal_id": "gov_action1fdatlfcdnzzcw5x9pnt9r42v992nqw65zze57s8tyk0jll78eyusqccn9gc",
+      "lifecycle": "expired",
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": 647,
+      "expired_epoch": 646
+    },
+    {
+      "proposal_id": "gov_action1fk4nx9zhkcdcyjaudwjtnkd7gagwyhqtth2zypawkc78gvdxkuzqqtvqdkv",
+      "lifecycle": "enacted",
+      "ratified_epoch": 601,
+      "enacted_epoch": 602,
+      "dropped_epoch": null,
+      "expired_epoch": null
+    },
+    {
+      "proposal_id": "gov_action1fah9m7dxu99af8jqdc4mkrgs3va790nyh9tfhycq2wsvrm47p4rsqtcm6ry",
+      "lifecycle": "enacted",
+      "ratified_epoch": 642,
+      "enacted_epoch": 643,
+      "dropped_epoch": null,
+      "expired_epoch": null
+    },
+    {
+      "proposal_id": "gov_action1fl6r784t2ffw7q96du2znhprw90r3xvrfugvqelgqewgxex42kdqq9tgrd5",
+      "lifecycle": "expired",
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": 581,
+      "expired_epoch": 580
+    },
+    {
+      "proposal_id": "gov_action1286ft23r7jem825s4l0y5rn8sgam0tz2ce04l7a38qmnhp3l9a6qqn850dw",
+      "lifecycle": "expired",
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": 526,
+      "expired_epoch": 525
+    },
+    {
+      "proposal_id": "gov_action122wue2k65qq8gmpz795z2axt8apka6ay6xt3pwg8jxj5yfkujmtsqvlfpu7",
+      "lifecycle": "enacted",
+      "ratified_epoch": 649,
+      "enacted_epoch": 650,
+      "dropped_epoch": null,
+      "expired_epoch": null
+    },
+    {
+      "proposal_id": "gov_action12sumv9qky4pkenmqp7gshv9nxqdk9zyn8gkd77fewkyy3t5tnxtsq457vgq",
+      "lifecycle": "expired",
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": 647,
+      "expired_epoch": 646
+    },
+    {
+      "proposal_id": "gov_action12meeq4r43udremwpm6fzt4nt7fctvt0ah7798x036m2r4nhlccmqqhmr9wx",
+      "lifecycle": "expired",
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": 550,
+      "expired_epoch": 549
+    },
+    {
+      "proposal_id": "gov_action1t87n2vjnavthuggyarerafxx8c7n9mu4c7r96qlfp5uggsjdc8dsqymg588",
+      "lifecycle": "expired",
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": 518,
+      "expired_epoch": 517
+    },
+    {
+      "proposal_id": "gov_action1ttgs45ulfxs0jwkfrecystc3flduhszmyzk8wnd7yw5za77tsg9qq4afmus",
+      "lifecycle": "enacted",
+      "ratified_epoch": 636,
+      "enacted_epoch": 637,
+      "dropped_epoch": null,
+      "expired_epoch": null
+    },
+    {
+      "proposal_id": "gov_action1t5ap7etluvct2x69nj5mfqhurgakuvekyflcsrv2qkrhrs378n3qq3z2c22",
+      "lifecycle": "expired",
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": 644,
+      "expired_epoch": 643
+    },
+    {
+      "proposal_id": "gov_action1vrkk4dpuss8l3z9g4uc2rmf8ks0f7j534zvz9v4k85dlc54wa3zsqq68rx0",
+      "lifecycle": "enacted",
+      "ratified_epoch": 570,
+      "enacted_epoch": 571,
+      "dropped_epoch": null,
+      "expired_epoch": null
+    },
+    {
+      "proposal_id": "gov_action1vdlrcftd48qn2zz8egepr6xyfcmxpfz8r69k769gc5mhg662adesq9yy8pl",
+      "lifecycle": "expired",
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": 564,
+      "expired_epoch": 563
+    },
+    {
+      "proposal_id": "gov_action1dmwlfuwm45r0x2d2d96r2kwyjv9hk6ylzmq8xpsay2xecesn6xwqqdlv55z",
+      "lifecycle": "expired",
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": 669,
+      "expired_epoch": 668
+    },
+    {
+      "proposal_id": "gov_action1wpjynage9uu4rg7rev2g2g2u0spvj5g3fe6lqq286m3dl5tdv47sqhysy4u",
+      "lifecycle": "expired",
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": 672,
+      "expired_epoch": 671
+    },
+    {
+      "proposal_id": "gov_action1wfy3vzxurfgq6wrpxg2qdx3t6wm7ng8xwr26h47kxa8xhd20cr5qqz0wzfc",
+      "lifecycle": "expired",
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": 670,
+      "expired_epoch": 669
+    },
+    {
+      "proposal_id": "gov_action1w2w64uhelz0cg2np7m37hal905tdd7jpzm3fcyc3g7qvkwgfppgqqfsggt5",
+      "lifecycle": "enacted",
+      "ratified_epoch": 653,
+      "enacted_epoch": 654,
+      "dropped_epoch": null,
+      "expired_epoch": null
+    },
+    {
+      "proposal_id": "gov_action1wwjwkg2g0qwr0mehey9r8gwn6qz3r28wl6wdl2s75kfmpy8j87tqqtft9tp",
+      "lifecycle": "expired",
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": 619,
+      "expired_epoch": 618
+    },
+    {
+      "proposal_id": "gov_action1w0shrfxqwv95kk0v4cn34wylz25a2cmqkq5jpc0e2yrahhqava3qqfu3vtv",
+      "lifecycle": "enacted",
+      "ratified_epoch": 633,
+      "enacted_epoch": 634,
+      "dropped_epoch": null,
+      "expired_epoch": null
+    },
+    {
+      "proposal_id": "gov_action1w0shrfxqwv95kk0v4cn34wylz25a2cmqkq5jpc0e2yrahhqava3qz6es0cp",
+      "lifecycle": "enacted",
+      "ratified_epoch": 633,
+      "enacted_epoch": 634,
+      "dropped_epoch": null,
+      "expired_epoch": null
+    },
+    {
+      "proposal_id": "gov_action1w0shrfxqwv95kk0v4cn34wylz25a2cmqkq5jpc0e2yrahhqava3qyxkn2yk",
+      "lifecycle": "enacted",
+      "ratified_epoch": 633,
+      "enacted_epoch": 634,
+      "dropped_epoch": null,
+      "expired_epoch": null
+    },
+    {
+      "proposal_id": "gov_action1w0shrfxqwv95kk0v4cn34wylz25a2cmqkq5jpc0e2yrahhqava3qx4njfhm",
+      "lifecycle": "enacted",
+      "ratified_epoch": 633,
+      "enacted_epoch": 634,
+      "dropped_epoch": null,
+      "expired_epoch": null
+    },
+    {
+      "proposal_id": "gov_action1w0shrfxqwv95kk0v4cn34wylz25a2cmqkq5jpc0e2yrahhqava3qghg4q43",
+      "lifecycle": "expired",
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": 634,
+      "expired_epoch": 633
+    },
+    {
+      "proposal_id": "gov_action1w0shrfxqwv95kk0v4cn34wylz25a2cmqkq5jpc0e2yrahhqava3q2yd5rxu",
+      "lifecycle": "enacted",
+      "ratified_epoch": 633,
+      "enacted_epoch": 634,
+      "dropped_epoch": null,
+      "expired_epoch": null
+    },
+    {
+      "proposal_id": "gov_action1w0shrfxqwv95kk0v4cn34wylz25a2cmqkq5jpc0e2yrahhqava3qvczhx6t",
+      "lifecycle": "enacted",
+      "ratified_epoch": 633,
+      "enacted_epoch": 634,
+      "dropped_epoch": null,
+      "expired_epoch": null
+    },
+    {
+      "proposal_id": "gov_action1w0shrfxqwv95kk0v4cn34wylz25a2cmqkq5jpc0e2yrahhqava3qwt8k9fx",
+      "lifecycle": "expired",
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": 634,
+      "expired_epoch": 633
+    },
+    {
+      "proposal_id": "gov_action1w0shrfxqwv95kk0v4cn34wylz25a2cmqkq5jpc0e2yrahhqava3qsuae57l",
+      "lifecycle": "expired",
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": 634,
+      "expired_epoch": 633
+    },
+    {
+      "proposal_id": "gov_action1whncs25w727rj5tml7lmv48gnaf9mm66sdjds8s3l306et7xmkdsqzqd7s2",
+      "lifecycle": "expired",
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": 662,
+      "expired_epoch": 661
+    },
+    {
+      "proposal_id": "gov_action10dp9wzmgt2nqshyrghufff4sfhcxedhmzluly5k0azguatnsthwqqs84cjf",
+      "lifecycle": "expired",
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": 635,
+      "expired_epoch": 634
+    },
+    {
+      "proposal_id": "gov_action105mjyzm3spjppny2m776lwk5jnsuu07uva9tz0yg5u4nkf770rvsql5raht",
+      "lifecycle": "expired",
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": 657,
+      "expired_epoch": 656
+    },
+    {
+      "proposal_id": "gov_action10k0unljvaej0kd89w7pn0zkgdx59c7xkl0x5q78dzvdtd73u0kmqq5xl5y5",
+      "lifecycle": "expired",
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": 562,
+      "expired_epoch": 561
+    },
+    {
+      "proposal_id": "gov_action10ueqgzwenxr39le68n0se9peu92r7gm2846xwehh3u0ahc0qd0uqqyljxu5",
+      "lifecycle": "expired",
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": 554,
+      "expired_epoch": 553
+    },
+    {
+      "proposal_id": "gov_action10lty9xka3unprtvdfrqvcjgsz33sjwhv9p06afqzar8au782trtsq7dhd95",
+      "lifecycle": "expired",
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": 522,
+      "expired_epoch": 521
+    },
+    {
+      "proposal_id": "gov_action1suskjc6c4nw58c6wtmv77xe79gwj47wp4gvh9cqhhxujwxmam3cqqkz5nwj",
+      "lifecycle": "expired",
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": 645,
+      "expired_epoch": 644
+    },
+    {
+      "proposal_id": "gov_action13qr78nhrhetywapvx2wpm63y9uxpc2dc45zsu9gkncasxqhuhltqqqfu32x",
+      "lifecycle": "enacted",
+      "ratified_epoch": 623,
+      "enacted_epoch": 624,
+      "dropped_epoch": null,
+      "expired_epoch": null
+    },
+    {
+      "proposal_id": "gov_action13pzmlsmmktmfareqpl3gzj9nm63ugwvmp3y7urkjhd8rf89tn6msq95mp3f",
+      "lifecycle": "expired",
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": 614,
+      "expired_epoch": 613
+    },
+    {
+      "proposal_id": "gov_action13836fuy3yttxn4hkeqka398q9qnwsjtmul4sxc3nht7qae8uvejsqm7ukh8",
+      "lifecycle": "expired",
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": 587,
+      "expired_epoch": 586
+    },
+    {
+      "proposal_id": "gov_action13tfag48nf94rtjcdq7c06vhkslmxxw9h6c88sl7q5g5nnewcsvlqqfgyy3v",
+      "lifecycle": "enacted",
+      "ratified_epoch": 574,
+      "enacted_epoch": 575,
+      "dropped_epoch": null,
+      "expired_epoch": null
+    },
+    {
+      "proposal_id": "gov_action13tfag48nf94rtjcdq7c06vhkslmxxw9h6c88sl7q5g5nnewcsvlqz6d98zp",
+      "lifecycle": "enacted",
+      "ratified_epoch": 574,
+      "enacted_epoch": 575,
+      "dropped_epoch": null,
+      "expired_epoch": null
+    },
+    {
+      "proposal_id": "gov_action13tfag48nf94rtjcdq7c06vhkslmxxw9h6c88sl7q5g5nnewcsvlqyxzxz7k",
+      "lifecycle": "enacted",
+      "ratified_epoch": 575,
+      "enacted_epoch": 576,
+      "dropped_epoch": null,
+      "expired_epoch": null
+    },
+    {
+      "proposal_id": "gov_action13tfag48nf94rtjcdq7c06vhkslmxxw9h6c88sl7q5g5nnewcsvlqx488pdm",
+      "lifecycle": "enacted",
+      "ratified_epoch": 575,
+      "enacted_epoch": 576,
+      "dropped_epoch": null,
+      "expired_epoch": null
+    },
+    {
+      "proposal_id": "gov_action13tfag48nf94rtjcdq7c06vhkslmxxw9h6c88sl7q5g5nnewcsvlqghuqg03",
+      "lifecycle": "enacted",
+      "ratified_epoch": 575,
+      "enacted_epoch": 576,
+      "dropped_epoch": null,
+      "expired_epoch": null
+    },
+    {
+      "proposal_id": "gov_action13tfag48nf94rtjcdq7c06vhkslmxxw9h6c88sl7q5g5nnewcsvlq2yeptuu",
+      "lifecycle": "enacted",
+      "ratified_epoch": 575,
+      "enacted_epoch": 576,
+      "dropped_epoch": null,
+      "expired_epoch": null
+    },
+    {
+      "proposal_id": "gov_action13tfag48nf94rtjcdq7c06vhkslmxxw9h6c88sl7q5g5nnewcsvlqvckzwqt",
+      "lifecycle": "enacted",
+      "ratified_epoch": 575,
+      "enacted_epoch": 576,
+      "dropped_epoch": null,
+      "expired_epoch": null
+    },
+    {
+      "proposal_id": "gov_action13tfag48nf94rtjcdq7c06vhkslmxxw9h6c88sl7q5g5nnewcsvlqwtnrdnx",
+      "lifecycle": "enacted",
+      "ratified_epoch": 575,
+      "enacted_epoch": 576,
+      "dropped_epoch": null,
+      "expired_epoch": null
+    },
+    {
+      "proposal_id": "gov_action13tfag48nf94rtjcdq7c06vhkslmxxw9h6c88sl7q5g5nnewcsvlqsufvuyl",
+      "lifecycle": "enacted",
+      "ratified_epoch": 575,
+      "enacted_epoch": 576,
+      "dropped_epoch": null,
+      "expired_epoch": null
+    },
+    {
+      "proposal_id": "gov_action13tfag48nf94rtjcdq7c06vhkslmxxw9h6c88sl7q5g5nnewcsvlqj0vdlhj",
+      "lifecycle": "enacted",
+      "ratified_epoch": 575,
+      "enacted_epoch": 576,
+      "dropped_epoch": null,
+      "expired_epoch": null
+    },
+    {
+      "proposal_id": "gov_action13tfag48nf94rtjcdq7c06vhkslmxxw9h6c88sl7q5g5nnewcsvlq5nrw6t9",
+      "lifecycle": "enacted",
+      "ratified_epoch": 575,
+      "enacted_epoch": 576,
+      "dropped_epoch": null,
+      "expired_epoch": null
+    },
+    {
+      "proposal_id": "gov_action13tfag48nf94rtjcdq7c06vhkslmxxw9h6c88sl7q5g5nnewcsvlqkqx0ecg",
+      "lifecycle": "enacted",
+      "ratified_epoch": 575,
+      "enacted_epoch": 576,
+      "dropped_epoch": null,
+      "expired_epoch": null
+    },
+    {
+      "proposal_id": "gov_action13tfag48nf94rtjcdq7c06vhkslmxxw9h6c88sl7q5g5nnewcsvlqczags6z",
+      "lifecycle": "enacted",
+      "ratified_epoch": 575,
+      "enacted_epoch": 576,
+      "dropped_epoch": null,
+      "expired_epoch": null
+    },
+    {
+      "proposal_id": "gov_action13tfag48nf94rtjcdq7c06vhkslmxxw9h6c88sl7q5g5nnewcsvlq63cfnf0",
+      "lifecycle": "enacted",
+      "ratified_epoch": 575,
+      "enacted_epoch": 576,
+      "dropped_epoch": null,
+      "expired_epoch": null
+    },
+    {
+      "proposal_id": "gov_action13tfag48nf94rtjcdq7c06vhkslmxxw9h6c88sl7q5g5nnewcsvlqudh2k4c",
+      "lifecycle": "enacted",
+      "ratified_epoch": 575,
+      "enacted_epoch": 576,
+      "dropped_epoch": null,
+      "expired_epoch": null
+    },
+    {
+      "proposal_id": "gov_action13tfag48nf94rtjcdq7c06vhkslmxxw9h6c88sl7q5g5nnewcsvlq77jt4x4",
+      "lifecycle": "enacted",
+      "ratified_epoch": 575,
+      "enacted_epoch": 576,
+      "dropped_epoch": null,
+      "expired_epoch": null
+    },
+    {
+      "proposal_id": "gov_action13tfag48nf94rtjcdq7c06vhkslmxxw9h6c88sl7q5g5nnewcsvlpqx4t762",
+      "lifecycle": "enacted",
+      "ratified_epoch": 575,
+      "enacted_epoch": 576,
+      "dropped_epoch": null,
+      "expired_epoch": null
+    },
+    {
+      "proposal_id": "gov_action13tfag48nf94rtjcdq7c06vhkslmxxw9h6c88sl7q5g5nnewcsvlpz4s2af8",
+      "lifecycle": "enacted",
+      "ratified_epoch": 575,
+      "enacted_epoch": 576,
+      "dropped_epoch": null,
+      "expired_epoch": null
+    },
+    {
+      "proposal_id": "gov_action13tfag48nf94rtjcdq7c06vhkslmxxw9h6c88sl7q5g5nnewcsvlpyflfc4s",
+      "lifecycle": "enacted",
+      "ratified_epoch": 575,
+      "enacted_epoch": 576,
+      "dropped_epoch": null,
+      "expired_epoch": null
+    },
+    {
+      "proposal_id": "gov_action13tfag48nf94rtjcdq7c06vhkslmxxw9h6c88sl7q5g5nnewcsvlpx66gmxa",
+      "lifecycle": "enacted",
+      "ratified_epoch": 577,
+      "enacted_epoch": 578,
+      "dropped_epoch": null,
+      "expired_epoch": null
+    },
+    {
+      "proposal_id": "gov_action13tfag48nf94rtjcdq7c06vhkslmxxw9h6c88sl7q5g5nnewcsvlpgcp0jyh",
+      "lifecycle": "enacted",
+      "ratified_epoch": 575,
+      "enacted_epoch": 576,
+      "dropped_epoch": null,
+      "expired_epoch": null
+    },
+    {
+      "proposal_id": "gov_action13tfag48nf94rtjcdq7c06vhkslmxxw9h6c88sl7q5g5nnewcsvlp2tyw3h6",
+      "lifecycle": "enacted",
+      "ratified_epoch": 575,
+      "enacted_epoch": 576,
+      "dropped_epoch": null,
+      "expired_epoch": null
+    },
+    {
+      "proposal_id": "gov_action13tfag48nf94rtjcdq7c06vhkslmxxw9h6c88sl7q5g5nnewcsvlpvhtd5td",
+      "lifecycle": "enacted",
+      "ratified_epoch": 577,
+      "enacted_epoch": 578,
+      "dropped_epoch": null,
+      "expired_epoch": null
+    },
+    {
+      "proposal_id": "gov_action13tfag48nf94rtjcdq7c06vhkslmxxw9h6c88sl7q5g5nnewcsvlpwywvhcq",
+      "lifecycle": "enacted",
+      "ratified_epoch": 574,
+      "enacted_epoch": 575,
+      "dropped_epoch": null,
+      "expired_epoch": null
+    },
+    {
+      "proposal_id": "gov_action13tfag48nf94rtjcdq7c06vhkslmxxw9h6c88sl7q5g5nnewcsvlpsn5rx0e",
+      "lifecycle": "enacted",
+      "ratified_epoch": 575,
+      "enacted_epoch": 576,
+      "dropped_epoch": null,
+      "expired_epoch": null
+    },
+    {
+      "proposal_id": "gov_action13tfag48nf94rtjcdq7c06vhkslmxxw9h6c88sl7q5g5nnewcsvlpjq3z9u5",
+      "lifecycle": "enacted",
+      "ratified_epoch": 576,
+      "enacted_epoch": 577,
+      "dropped_epoch": null,
+      "expired_epoch": null
+    },
+    {
+      "proposal_id": "gov_action13tfag48nf94rtjcdq7c06vhkslmxxw9h6c88sl7q5g5nnewcsvlp5u7pqqr",
+      "lifecycle": "enacted",
+      "ratified_epoch": 576,
+      "enacted_epoch": 577,
+      "dropped_epoch": null,
+      "expired_epoch": null
+    },
+    {
+      "proposal_id": "gov_action13tfag48nf94rtjcdq7c06vhkslmxxw9h6c88sl7q5g5nnewcsvlpk0mqrnw",
+      "lifecycle": "expired",
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": 578,
+      "expired_epoch": 577
+    },
+    {
+      "proposal_id": "gov_action13tfag48nf94rtjcdq7c06vhkslmxxw9h6c88sl7q5g5nnewcsvlpcdq823y",
+      "lifecycle": "enacted",
+      "ratified_epoch": 577,
+      "enacted_epoch": 578,
+      "dropped_epoch": null,
+      "expired_epoch": null
+    },
+    {
+      "proposal_id": "gov_action13tfag48nf94rtjcdq7c06vhkslmxxw9h6c88sl7q5g5nnewcsvlp679xfzf",
+      "lifecycle": "enacted",
+      "ratified_epoch": 577,
+      "enacted_epoch": 578,
+      "dropped_epoch": null,
+      "expired_epoch": null
+    },
+    {
+      "proposal_id": "gov_action13tfag48nf94rtjcdq7c06vhkslmxxw9h6c88sl7q5g5nnewcsvlpuz29v77",
+      "lifecycle": "expired",
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": 578,
+      "expired_epoch": 577
+    },
+    {
+      "proposal_id": "gov_action13tfag48nf94rtjcdq7c06vhkslmxxw9h6c88sl7q5g5nnewcsvlp730y0dn",
+      "lifecycle": "enacted",
+      "ratified_epoch": 575,
+      "enacted_epoch": 576,
+      "dropped_epoch": null,
+      "expired_epoch": null
+    },
+    {
+      "proposal_id": "gov_action13tfag48nf94rtjcdq7c06vhkslmxxw9h6c88sl7q5g5nnewcsvlzqhm6e8q",
+      "lifecycle": "enacted",
+      "ratified_epoch": 575,
+      "enacted_epoch": 576,
+      "dropped_epoch": null,
+      "expired_epoch": null
+    },
+    {
+      "proposal_id": "gov_action13tfag48nf94rtjcdq7c06vhkslmxxw9h6c88sl7q5g5nnewcsvlzzy7m65d",
+      "lifecycle": "enacted",
+      "ratified_epoch": 575,
+      "enacted_epoch": 576,
+      "dropped_epoch": null,
+      "expired_epoch": null
+    },
+    {
+      "proposal_id": "gov_action13tfag48nf94rtjcdq7c06vhkslmxxw9h6c88sl7q5g5nnewcsvlzyc3clg6",
+      "lifecycle": "enacted",
+      "ratified_epoch": 575,
+      "enacted_epoch": 576,
+      "dropped_epoch": null,
+      "expired_epoch": null
+    },
+    {
+      "proposal_id": "gov_action13tfag48nf94rtjcdq7c06vhkslmxxw9h6c88sl7q5g5nnewcsvlzxt5eumh",
+      "lifecycle": "enacted",
+      "ratified_epoch": 577,
+      "enacted_epoch": 578,
+      "dropped_epoch": null,
+      "expired_epoch": null
+    },
+    {
+      "proposal_id": "gov_action13tfag48nf94rtjcdq7c06vhkslmxxw9h6c88sl7q5g5nnewcsvlzgf074ea",
+      "lifecycle": "enacted",
+      "ratified_epoch": 575,
+      "enacted_epoch": 576,
+      "dropped_epoch": null,
+      "expired_epoch": null
+    },
+    {
+      "proposal_id": "gov_action133jnaewfsq8x6v08ndd87l2yqryp63r30t2dkceacxx5cply5n7sqzlcyqf",
+      "lifecycle": "enacted",
+      "ratified_epoch": 541,
+      "enacted_epoch": 542,
+      "dropped_epoch": null,
+      "expired_epoch": null
+    },
+    {
+      "proposal_id": "gov_action13a2dqgwxum7d6kjfprcs57cf9733ek2dkt5qnuhqd4ll5ntcwu7sqluwkxd",
+      "lifecycle": "expired",
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": 605,
+      "expired_epoch": 604
+    },
+    {
+      "proposal_id": "gov_action1jr84r96lnsvu9yd6c0jhxe9gj5r7vnd2pgkntc6klplxdpyzz4tqqc9uldx",
+      "lifecycle": "expired",
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": 588,
+      "expired_epoch": 587
+    },
+    {
+      "proposal_id": "gov_action1jxne7hynfd7frcczwumd2eggps4kvy0msjztz9t0mutpy870ksgqqp6vp3p",
+      "lifecycle": "enacted",
+      "ratified_epoch": 608,
+      "enacted_epoch": 609,
+      "dropped_epoch": null,
+      "expired_epoch": null
+    },
+    {
+      "proposal_id": "gov_action1js2s9v92zpxg2rge0y3jt9zy626he2m67x9kx9phw4r942kvsn6sqfym0d7",
+      "lifecycle": "expired",
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": 547,
+      "expired_epoch": 546
+    },
+    {
+      "proposal_id": "gov_action1n9hdlcmshrj3hee4g8n4fxdgrprpxp0r03l6psd3j0evtpck0nrsqm57age",
+      "lifecycle": "expired",
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": 591,
+      "expired_epoch": 590
+    },
+    {
+      "proposal_id": "gov_action1ngpqafax5rvp8lcgey4asvqtycrh4e56fwp8cn2r9trx2ysryhtsqdm3w3z",
+      "lifecycle": "expired",
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": 639,
+      "expired_epoch": 638
+    },
+    {
+      "proposal_id": "gov_action1nd3t833j7v5sz65k3tp9yyvztw60sjcjgcgjr37682s3m7frwrusqmd2k80",
+      "lifecycle": "expired",
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": 555,
+      "expired_epoch": 554
+    },
+    {
+      "proposal_id": "gov_action1n5sn54mgf47a7men2ryq6ppx88kta4wvenz2qkl4f9v6ppje8easqxwm88m",
+      "lifecycle": "expired",
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": 575,
+      "expired_epoch": 574
+    },
+    {
+      "proposal_id": "gov_action15dh2lt4qskmhl97vat8s0l552ruvddrlasa0jndg7lg43g0uju3qq78hvja",
+      "lifecycle": "expired",
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": 598,
+      "expired_epoch": 597
+    },
+    {
+      "proposal_id": "gov_action15ce4qnwug759939wqv782pvh6qg68khspg8kh02gmex99mcsytwqqqr7jkr",
+      "lifecycle": "expired",
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": 611,
+      "expired_epoch": 610
+    },
+    {
+      "proposal_id": "gov_action15atytcy8ru7mkcs8m7r8mx7k5x36t0h6grtgmak6v5wmf4nq07lsqhakceq",
+      "lifecycle": "expired",
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": 648,
+      "expired_epoch": 647
+    },
+    {
+      "proposal_id": "gov_action142ndnn9hycuuwld5ddemash2l709ln06qjgfeudq77z45nf3fpdqqn7pwux",
+      "lifecycle": "enacted",
+      "ratified_epoch": 639,
+      "enacted_epoch": 640,
+      "dropped_epoch": null,
+      "expired_epoch": null
+    },
+    {
+      "proposal_id": "gov_action14dr5yg75pchr2sz42djtuflpvx5qnsek29qg7s7cft8lzrqt5vrqqtqntpk",
+      "lifecycle": "expired",
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": 654,
+      "expired_epoch": 653
+    },
+    {
+      "proposal_id": "gov_action14u26vcn3wmcnhc5pqrt6494ypugr7c7f3e2ns60r32cntl6zjtxsqqgeu8p",
+      "lifecycle": "expired",
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": 636,
+      "expired_epoch": 635
+    },
+    {
+      "proposal_id": "gov_action1ky2j077de82par6f0hny5q56rpnn5hh0csfhrpzeq3hsk7s6vetqquz3scv",
+      "lifecycle": "expired",
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": 629,
+      "expired_epoch": 628
+    },
+    {
+      "proposal_id": "gov_action1k2jertppnnndejjcglszfqq4yzw8evzrd2nt66rr6rqlz54xp0zsq05ecsn",
+      "lifecycle": "enacted",
+      "ratified_epoch": 525,
+      "enacted_epoch": 526,
+      "dropped_epoch": null,
+      "expired_epoch": null
+    },
+    {
+      "proposal_id": "gov_action1k02990lhw6wh74t7c6ufw3mqaek9ujtvyan99dj5qv5kvcs7pn8sqcw2nc5",
+      "lifecycle": "expired",
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": 646,
+      "expired_epoch": 645
+    },
+    {
+      "proposal_id": "gov_action1k02990lhw6wh74t7c6ufw3mqaek9ujtvyan99dj5qv5kvcs7pn8sztttste",
+      "lifecycle": "enacted",
+      "ratified_epoch": 644,
+      "enacted_epoch": 645,
+      "dropped_epoch": null,
+      "expired_epoch": null
+    },
+    {
+      "proposal_id": "gov_action1k02990lhw6wh74t7c6ufw3mqaek9ujtvyan99dj5qv5kvcs7pn8syhyg4hw",
+      "lifecycle": "enacted",
+      "ratified_epoch": 645,
+      "enacted_epoch": 646,
+      "dropped_epoch": null,
+      "expired_epoch": null
+    },
+    {
+      "proposal_id": "gov_action1k02990lhw6wh74t7c6ufw3mqaek9ujtvyan99dj5qv5kvcs7pn8sxypfkyr",
+      "lifecycle": "enacted",
+      "ratified_epoch": 645,
+      "enacted_epoch": 646,
+      "dropped_epoch": null,
+      "expired_epoch": null
+    },
+    {
+      "proposal_id": "gov_action1k02990lhw6wh74t7c6ufw3mqaek9ujtvyan99dj5qv5kvcs7pn8sgx6wlxf",
+      "lifecycle": "enacted",
+      "ratified_epoch": 645,
+      "enacted_epoch": 646,
+      "dropped_epoch": null,
+      "expired_epoch": null
+    },
+    {
+      "proposal_id": "gov_action1k02990lhw6wh74t7c6ufw3mqaek9ujtvyan99dj5qv5kvcs7pn8s24l0u4y",
+      "lifecycle": "enacted",
+      "ratified_epoch": 645,
+      "enacted_epoch": 646,
+      "dropped_epoch": null,
+      "expired_epoch": null
+    },
+    {
+      "proposal_id": "gov_action1k02990lhw6wh74t7c6ufw3mqaek9ujtvyan99dj5qv5kvcs7pn8svfsvefn",
+      "lifecycle": "enacted",
+      "ratified_epoch": 645,
+      "enacted_epoch": 646,
+      "dropped_epoch": null,
+      "expired_epoch": null
+    },
+    {
+      "proposal_id": "gov_action1k02990lhw6wh74t7c6ufw3mqaek9ujtvyan99dj5qv5kvcs7pn8sw64d667",
+      "lifecycle": "enacted",
+      "ratified_epoch": 644,
+      "enacted_epoch": 645,
+      "dropped_epoch": null,
+      "expired_epoch": null
+    },
+    {
+      "proposal_id": "gov_action1k02990lhw6wh74t7c6ufw3mqaek9ujtvyan99dj5qv5kvcs7pn8ssd0ztd8",
+      "lifecycle": "enacted",
+      "ratified_epoch": 644,
+      "enacted_epoch": 645,
+      "dropped_epoch": null,
+      "expired_epoch": null
+    },
+    {
+      "proposal_id": "gov_action1k02990lhw6wh74t7c6ufw3mqaek9ujtvyan99dj5qv5kvcs7pn8sj72rg72",
+      "lifecycle": "enacted",
+      "ratified_epoch": 644,
+      "enacted_epoch": 645,
+      "dropped_epoch": null,
+      "expired_epoch": null
+    },
+    {
+      "proposal_id": "gov_action1k02990lhw6wh74t7c6ufw3mqaek9ujtvyan99dj5qv5kvcs7pn8s5z9qdza",
+      "lifecycle": "enacted",
+      "ratified_epoch": 644,
+      "enacted_epoch": 645,
+      "dropped_epoch": null,
+      "expired_epoch": null
+    },
+    {
+      "proposal_id": "gov_action1kj6ghzuz9wcq88f3y72cyyeekdcemlq0dqk4zpjd4eck5assuypqq0pckkw",
+      "lifecycle": "expired",
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": 636,
+      "expired_epoch": 635
+    },
+    {
+      "proposal_id": "gov_action1k5vwlfrxtyusd2ec37tckd54gjvqn2kd72xj4t6wkkapdv7zfg0qq468n2r",
+      "lifecycle": "expired",
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": 627,
+      "expired_epoch": 626
+    },
+    {
+      "proposal_id": "gov_action1h4ygjv0hjfj3lmafcm76rpdzcm8vsvj9k5wejn3npyxwxm3fesnqqw9kxxz",
+      "lifecycle": "expired",
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": 564,
+      "expired_epoch": 563
+    },
+    {
+      "proposal_id": "gov_action1hkgl5l4fknsf7aktmcatkz6kfl7xpvn7rzh5vnxwexl0n3cc6zrsqt5459v",
+      "lifecycle": "expired",
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": 631,
+      "expired_epoch": 630
+    },
+    {
+      "proposal_id": "gov_action1cp0w6zwgwpj98jtu3r2q838lgwmhs6j49l58zx4q05lx220lmzaqqztnljz",
+      "lifecycle": "enacted",
+      "ratified_epoch": 638,
+      "enacted_epoch": 639,
+      "dropped_epoch": null,
+      "expired_epoch": null
+    },
+    {
+      "proposal_id": "gov_action1cpnqmlgpkz3dnwnm4spqzsmsp93y9mr4vqcm2ltcpqyyf7a7nszsq4h586r",
+      "lifecycle": "expired",
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": 648,
+      "expired_epoch": 647
+    },
+    {
+      "proposal_id": "gov_action1cgdsp7g0rr7wgqp7maptpvx525fxuqwfgm5qe3f5r20ew5x2772sq0m5y83",
+      "lifecycle": "enacted",
+      "ratified_epoch": 613,
+      "enacted_epoch": 614,
+      "dropped_epoch": null,
+      "expired_epoch": null
+    },
+    {
+      "proposal_id": "gov_action1cadmygtqv6r64pvwezw859wg36wpwp209cz94cc7ej9fdp7dyphqq58n5ur",
+      "lifecycle": "enacted",
+      "ratified_epoch": 642,
+      "enacted_epoch": 643,
+      "dropped_epoch": null,
+      "expired_epoch": null
+    },
+    {
+      "proposal_id": "gov_action1eqhnsdyf3exhp5mqt7sdjtl7xy69wqg8tvg854psns2jt72cra3qqrcnr8r",
+      "lifecycle": "enacted",
+      "ratified_epoch": 637,
+      "enacted_epoch": 638,
+      "dropped_epoch": null,
+      "expired_epoch": null
+    },
+    {
+      "proposal_id": "gov_action1ezp0r9rgf4njx93p9uq7l3kjs9m739jm0ntf26vplcmucec4jc0qqxjlfrc",
+      "lifecycle": "expired",
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": 594,
+      "expired_epoch": 593
+    },
+    {
+      "proposal_id": "gov_action169kllwhfmp488je5x5rwvufd08p8sztdcf0ghf5sp6ey2gnjdwaqql47xry",
+      "lifecycle": "expired",
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": 605,
+      "expired_epoch": 604
+    },
+    {
+      "proposal_id": "gov_action16f69yf2f35w9ds8sr05ewyr55jg5f439mu8882rv295fvf8m4kcqql7y6nc",
+      "lifecycle": "expired",
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": 597,
+      "expired_epoch": 596
+    },
+    {
+      "proposal_id": "gov_action16tdkp3fs0j6303e4utgp8rftdug0ckezr4sslgv8wxdaeq40ngpsq5sr06h",
+      "lifecycle": "expired",
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": 592,
+      "expired_epoch": 591
+    },
+    {
+      "proposal_id": "gov_action1654yj97lf7guxsh27phtknq2tsc4dajp95fh7vrucaltjy0502csq7qtkhq",
+      "lifecycle": "expired",
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": 644,
+      "expired_epoch": 643
+    },
+    {
+      "proposal_id": "gov_action1mr0qdz2jmagvsch6r08fhqvq6vu8jakt4c8m9s7ea7z0p740vntqq4yjd6j",
+      "lifecycle": "enacted",
+      "ratified_epoch": 646,
+      "enacted_epoch": 647,
+      "dropped_epoch": null,
+      "expired_epoch": null
+    },
+    {
+      "proposal_id": "gov_action1m3xx08yv788vfxqh6nfvrjtvmqpwezsy0ggaczctkyjmttc2wmxsq4jsr7q",
+      "lifecycle": "expired",
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": 613,
+      "expired_epoch": 612
+    },
+    {
+      "proposal_id": "gov_action1mmalzkcxpyn33t05hml2hxpwq0ffv6uu4mhe8sv7guz5nmm4afysqlmepzl",
+      "lifecycle": "expired",
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": 564,
+      "expired_epoch": 563
+    },
+    {
+      "proposal_id": "gov_action1mlvplrdk2t7eyclqeca77ppmfq3sghkr5hdppjqhdqdd573r7q6qqms7jwt",
+      "lifecycle": "expired",
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": 648,
+      "expired_epoch": 647
+    },
+    {
+      "proposal_id": "gov_action1mldvtys6ketjg87wtpvr6cd77kdrd8sp62a8sxgadhmxx2s8lh7sqp2qedq",
+      "lifecycle": "dropped",
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": 614,
+      "expired_epoch": null
+    },
+    {
+      "proposal_id": "gov_action1uzgqlh049u0j7epel29r425vyf9ttxmqwngw9kemyly0q6cwt5esqpwp09a",
+      "lifecycle": "expired",
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": 638,
+      "expired_epoch": 637
+    },
+    {
+      "proposal_id": "gov_action1u9x73kwufaxa70lfy59g4ynwyrcsaxdcd0gxzzmh67s9fxq4j8hqqk2phgh",
+      "lifecycle": "expired",
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": 565,
+      "expired_epoch": 564
+    },
+    {
+      "proposal_id": "gov_action1u4jrcvlkppjzuv5j9z5ksacwtvv77h6glu0knpcjut8gvjjfu0cqqt3alsy",
+      "lifecycle": "expired",
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": 590,
+      "expired_epoch": 589
+    },
+    {
+      "proposal_id": "gov_action1uhzd06a26qavzflvrx3gvcz6rzxkl6su2ns8t3seef5e8dl6nlgsqcgtufg",
+      "lifecycle": "enacted",
+      "ratified_epoch": 624,
+      "enacted_epoch": 625,
+      "dropped_epoch": null,
+      "expired_epoch": null
+    },
+    {
+      "proposal_id": "gov_action1a95na44kgedjk3k64ajpfp4p9d9jj3sgzc6tt9nmnkvgj7c9nraqq7g4d2u",
+      "lifecycle": "expired",
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": 624,
+      "expired_epoch": 623
+    },
+    {
+      "proposal_id": "gov_action1aw809r9gpk7eemt02alszw7lceyf0505uvntavm62rakkckr3nxsqd54zm8",
+      "lifecycle": "expired",
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": 608,
+      "expired_epoch": 607
+    },
+    {
+      "proposal_id": "gov_action17dfgtkeufcy945e3ssanqpmn09ft3gezhvepvvg7msmlmaz260dqqjtsmpe",
+      "lifecycle": "enacted",
+      "ratified_epoch": 624,
+      "enacted_epoch": 625,
+      "dropped_epoch": null,
+      "expired_epoch": null
+    },
+    {
+      "proposal_id": "gov_action174lclj6wswk3km6chl755vp24ja44yy8fjput7z20795hdpuax7qq67pvcp",
+      "lifecycle": "expired",
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": 657,
+      "expired_epoch": 656
+    },
+    {
+      "proposal_id": "gov_action17m7nv7839mw93hv889tqzj0umv9ckm780f0nq02fep78f50uedxqq6g5mt9",
+      "lifecycle": "expired",
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": 664,
+      "expired_epoch": 663
+    },
+    {
+      "proposal_id": "gov_action1lqun78lcznfa2gek49m3ydslakfnm8heargfp8sax9fk54yl6ghsqp042zv",
+      "lifecycle": "enacted",
+      "ratified_epoch": 605,
+      "enacted_epoch": 606,
+      "dropped_epoch": null,
+      "expired_epoch": null
+    },
+    {
+      "proposal_id": "gov_action1lwudrf9g66mzlrxhq62y5pvzhzzv9wgps7u04kne202udge7kknsqlgmhse",
+      "lifecycle": "enacted",
+      "ratified_epoch": 644,
+      "enacted_epoch": 645,
+      "dropped_epoch": null,
+      "expired_epoch": null
+    },
+    {
+      "proposal_id": "gov_action1lh2x3kjucjkggvwu6l3txggkvmrnhs3flpv8j35lvlcan4gax3xsq3cxfjc",
+      "lifecycle": "enacted",
+      "ratified_epoch": 643,
+      "enacted_epoch": 644,
+      "dropped_epoch": null,
+      "expired_epoch": null
+    },
+    {
+      "proposal_id": "gov_action1llcd7ezdx299xeep9azm4dvsvz7783qfrhykcu3sv2ykl4sewv2qq4myfpk",
+      "lifecycle": "expired",
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": 530,
+      "expired_epoch": 529
+    }
+  ]
+}

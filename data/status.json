@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "network": "mainnet",
+  "label": "RCADA",
+  "data_source": "https://api.koios.rest/api/v1/",
+  "generated_at_utc": "2026-12-09T21:15:43+00:00",
+  "last_successful_run": "2026-12-09T21:15:43+00:00",
+  "chain_tip_time": "2026-12-09T21:15:14+00:00",
+  "epoch": 672,
+  "block_hash": "1a1bd67ad58b756090c1992cbde4c7a50e07d662dea3af7847f5f4177b5e5928",
+  "block_height": 14308153,
+  "observed_end_tip_hash": "8194cc9da9f4313005ff66245ff51112ed3bbbf3635da96d211fdb8c7ef2b6a3",
+  "complete": true,
+  "validation_scope": "Koios pagination, identity, cross-reference and tip checks; not independent ledger proof",
+  "freshness_hours": 26,
+  "pagination": {
+    "proposals": {
+      "rows": 166,
+      "reported_total": 166,
+      "completion": "exact_count"
+    },
+    "DRep": {
+      "rows": 121,
+      "reported_total": 121,
+      "completion": "exact_count"
+    },
+    "SPO": {
+      "rows": 19,
+      "reported_total": 19,
+      "completion": "exact_count"
+    }
+  },
+  "drep": {
+    "id": "drep1yf7kjx5rlyuyzxkr4dzyccdfs8tesh29amrtcpyplu3asnqjgmdz3",
+    "active": true,
+    "status": "registered",
+    "expires_epoch_no": 689
+  },
+  "spo": {
+    "id": "pool1p82vmqednsalje23mpnz9u3qt9ruj79xu83mr6p8t93fw5fcu3y"
+  },
+  "counts": {
+    "active": 4,
+    "lifecycle_review": 0,
+    "drep_outstanding": 4,
+    "spo_outstanding": 0,
+    "drep_review": 0,
+    "spo_review": 0
+  },
+  "all_clear_at_snapshot": false,
+  "deadline_basis": "Estimated start of Koios expiration epoch, derived from mainnet tip slot; verify explorer/ledger deadline. Earlier ratification possible.",
+  "first_snapshot": true
+}

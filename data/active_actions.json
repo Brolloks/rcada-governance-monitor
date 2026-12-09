@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "network": "mainnet",
+  "generated_at_utc": "2026-12-09T21:15:43+00:00",
+  "block_hash": "1a1bd67ad58b756090c1992cbde4c7a50e07d662dea3af7847f5f4177b5e5928",
+  "actions": [
+    {
+      "proposal_id": "gov_action18q2lm853dj8aavxlme2ksc85vq9amxqlzxnkkzlmdvcwm7d9a9rsq0uj9yz",
+      "proposal_tx_hash": "3815fd9e916c8fdeb0dfde556860f4600bdd981f11a76b0bfb6b30edf9a5e947",
+      "proposal_index": 0,
+      "title": null,
+      "proposal_type": "TreasuryWithdrawals",
+      "lifecycle": "active",
+      "proposed_epoch": 668,
+      "expiration_epoch": 675,
+      "estimated_expiry_boundary_utc": "2026-12-20T21:44:51+00:00",
+      "next_epoch_boundary_utc": "2026-12-10T21:44:51+00:00",
+      "days_to_estimated_expiry": 11.02,
+      "early_ratification_possible": true,
+      "treasury_withdrawal_lovelace": 24995775000000,
+      "anchor_hash": "d8c29ffecfacabac757d78405af85043a52509217c7e229857374fed6fb05126",
+      "anchor_metadata_valid": null,
+      "previous_gov_action_proposal_id": null,
+      "possible_same_title_action_ids": [],
+      "new_since_previous_snapshot": null,
+      "drep": {
+        "status": "unvoted",
+        "vote": null
+      },
+      "spo_eligibility": "not_applicable",
+      "spo": {
+        "status": "not_applicable",
+        "vote": null
+      },
+      "action_url": "https://cardanoscan.io/govAction/gov_action18q2lm853dj8aavxlme2ksc85vq9amxqlzxnkkzlmdvcwm7d9a9rsq0uj9yz"
+    },
+    {
+      "proposal_id": "gov_action1ddqf0puqav2lg3uxx2dnnj287hlnw93yvnkyj37ul764myfe4hrsq7exfux",
+      "proposal_tx_hash": "6b40978780eb15f44786329b39c947f5ff37162464ec4947dcffb55d9139adc7",
+      "proposal_index": 0,
+      "title": null,
+      "proposal_type": "TreasuryWithdrawals",
+      "lifecycle": "active",
+      "proposed_epoch": 668,
+      "expiration_epoch": 675,
+      "estimated_expiry_boundary_utc": "2026-12-20T21:44:51+00:00",
+      "next_epoch_boundary_utc": "2026-12-10T21:44:51+00:00",
+      "days_to_estimated_expiry": 11.02,
+      "early_ratification_possible": true,
+      "treasury_withdrawal_lovelace": 600000000000,
+      "anchor_hash": "db91fd556808db2b8b8ec51511d2161d9a0a0d0e91004cb692d0bd0b903e4f27",
+      "anchor_metadata_valid": null,
+      "previous_gov_action_proposal_id": null,
+      "possible_same_title_action_ids": [],
+      "new_since_previous_snapshot": null,
+      "drep": {
+        "status": "unvoted",
+        "vote": null
+      },
+      "spo_eligibility": "not_applicable",
+      "spo": {
+        "status": "not_applicable",
+        "vote": null
+      },
+      "action_url": "https://cardanoscan.io/govAction/gov_action1ddqf0puqav2lg3uxx2dnnj287hlnw93yvnkyj37ul764myfe4hrsq7exfux"
+    },
+    {
+      "proposal_id": "gov_action1kqzhzfzw6fmmxm9p3fdehllmslsf36qrvqx3n8483pw0crgl0umsq4zkrnt",
+      "proposal_tx_hash": "b00571244ed277b36ca18a5b9bfffb87e098e803600d199ea7885cfc0d1f7f37",
+      "proposal_index": 0,
+      "title": null,
+      "proposal_type": "TreasuryWithdrawals",
+      "lifecycle": "active",
+      "proposed_epoch": 670,
+      "expiration_epoch": 677,
+      "estimated_expiry_boundary_utc": "2026-12-30T21:44:51+00:00",
+      "next_epoch_boundary_utc": "2026-12-10T21:44:51+00:00",
+      "days_to_estimated_expiry": 21.02,
+      "early_ratification_possible": true,
+      "treasury_withdrawal_lovelace": 3120000000000,
+      "anchor_hash": "b7032015fd3b20e5e6cf48e8f6b48fbe19e409fa4cef0d18a07080a9dabb7054",
+      "anchor_metadata_valid": null,
+      "previous_gov_action_proposal_id": null,
+      "possible_same_title_action_ids": [],
+      "new_since_previous_snapshot": null,
+      "drep": {
+        "status": "unvoted",
+        "vote": null
+      },
+      "spo_eligibility": "not_applicable",
+      "spo": {
+        "status": "not_applicable",
+        "vote": null
+      },
+      "action_url": "https://cardanoscan.io/govAction/gov_action1kqzhzfzw6fmmxm9p3fdehllmslsf36qrvqx3n8483pw0crgl0umsq4zkrnt"
+    },
+    {
+      "proposal_id": "gov_action1pkdqx3znue3fhmys936p23ftm4j5yhglkvcedk76r5nt9zl6092sqvsveqr",
+      "proposal_tx_hash": "0d9a034453e6629bec902c7415452bdd65425d1fb33196dbda1d26b28bfa7955",
+      "proposal_index": 0,
+      "title": null,
+      "proposal_type": "TreasuryWithdrawals",
+      "lifecycle": "active",
+      "proposed_epoch": 670,
+      "expiration_epoch": 677,
+      "estimated_expiry_boundary_utc": "2026-12-30T21:44:51+00:00",
+      "next_epoch_boundary_utc": "2026-12-10T21:44:51+00:00",
+      "days_to_estimated_expiry": 21.02,
+      "early_ratification_possible": true,
+      "treasury_withdrawal_lovelace": 2317500000000,
+      "anchor_hash": "dcde6d47d30036120a909e558c3c11d1ce65248a572cf12f5b3ee985c8b6619c",
+      "anchor_metadata_valid": null,
+      "previous_gov_action_proposal_id": null,
+      "possible_same_title_action_ids": [],
+      "new_since_previous_snapshot": null,
+      "drep": {
+        "status": "unvoted",
+        "vote": null
+      },
+      "spo_eligibility": "not_applicable",
+      "spo": {
+        "status": "not_applicable",
+        "vote": null
+      },
+      "action_url": "https://cardanoscan.io/govAction/gov_action1pkdqx3znue3fhmys936p23ftm4j5yhglkvcedk76r5nt9zl6092sqvsveqr"
+    }
+  ]
+}
