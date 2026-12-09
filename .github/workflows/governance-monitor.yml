@@ -1,0 +1,44 @@
+name: RCADA Governance Monitor
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 6 * * *'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: rcada-governance-monitor
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - name: Check out monitor repository
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          ref: main
+          persist-credentials: true
+      - name: Validate reconciliation logic
+        run: python3 scripts/governance_monitor.py --self-test
+      - name: Collect and validate public mainnet snapshot
+        run: python3 scripts/governance_monitor.py
+      - name: Publish complete snapshot in one commit
+        shell: bash
+        run: |
+          set -euo pipefail
+          git add -- data/status.json data/active_actions.json data/drep_votes.json data/spo_votes.json data/closed_actions.json GOVERNANCE_STATUS.md
+          if git diff --cached --quiet; then
+            echo "No changes to publish."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh validated public governance snapshot"
+          git push origin HEAD:main
