@@ -183,15 +183,44 @@ def latest_vote(rows):
             "voted_at_utc": iso(row["block_time"]), "block_height": height,
             "amended_or_repeated": len(rows) > 1}
 
+def metadata_title(value):
+    if isinstance(value, str):
+        return " ".join(value.split())[:250] or None
+    if isinstance(value, dict):
+        for key in ("@value", "value"):
+            if isinstance(value.get(key), str):
+                return metadata_title(value[key])
+    if isinstance(value, list):
+        for item in value:
+            found = metadata_title(item)
+            if found:
+                return found
+    return None
+
 def title_of(row):
     metadata = row.get("meta_json")
+    if isinstance(metadata, str):
+        try:
+            metadata = json.loads(metadata)
+        except (ValueError, TypeError):
+            return None
     if isinstance(metadata, dict):
-        body = metadata.get("body")
-        if isinstance(body, dict) and isinstance(body.get("title"), str):
-            return body["title"][:250]
-        if isinstance(metadata.get("title"), str):
-            return metadata["title"][:250]
+        for container in (metadata.get("body"), metadata):
+            if isinstance(container, dict):
+                for key in ("title", "CIP108:title", "cip108:title"):
+                    found = metadata_title(container.get(key))
+                    if found:
+                        return found
     return None
+
+def display_title(row, labels):
+    name = title_of(row)
+    if name:
+        return name, "koios_anchor_metadata"
+    name = metadata_title(labels.get(row["proposal_id"]))
+    if name:
+        return name, "configured_display_label_unverified"
+    return None, "unavailable"
 
 def withdrawal_total(row):
     if row["proposal_type"] != "TreasuryWithdrawals":
@@ -265,9 +294,11 @@ def collect(config):
     if old.exists():
         prior = json.loads(old.read_text())
         previous = {r["proposal_id"]: r for r in prior.get("actions", [])}
+    labels = config.get("action_title_labels", {})
+    require(isinstance(labels, dict), "Invalid display label configuration")
     titles = {}
     for r in proposals:
-        name = title_of(r)
+        name, _ = display_title(r, labels)
         if name:
             titles.setdefault(" ".join(name.casefold().split()), []).append(r["proposal_id"])
     actions, closed = [], []
@@ -278,7 +309,7 @@ def collect(config):
             closed.append({"proposal_id": action_id, "lifecycle": state,
                            **{k: row[k] for k in CLOSED}})
             continue
-        name = title_of(row)
+        name, title_source = display_title(row, labels)
         deadline = epoch_start + (row["expiration"] - epoch) * EPOCH_SECONDS
         spo = spo_eligibility(row)
         known_type = row["proposal_type"] in SPO_YES | SPO_NO | {"ParameterChange"}
@@ -294,7 +325,7 @@ def collect(config):
                 sp["status"] = "review"
         comparable = titles.get(" ".join(name.casefold().split()), []) if name else []
         actions.append({"proposal_id": action_id, "proposal_tx_hash": key[0], "proposal_index": key[1],
-            "title": name, "proposal_type": row["proposal_type"], "lifecycle": state,
+            "title": name, "title_source": title_source, "proposal_type": row["proposal_type"], "lifecycle": state,
             "proposed_epoch": row["proposed_epoch"], "expiration_epoch": row["expiration"],
             "estimated_expiry_boundary_utc": iso(deadline),
             "next_epoch_boundary_utc": iso(epoch_start + EPOCH_SECONDS),
@@ -361,6 +392,8 @@ def publish(status, actions, histories, closed):
               "|---|---|---:|---|---|---|"]
     for row in actions:
         label = markdown_text(row["title"] or row["proposal_id"])
+        if row["title_source"] == "configured_display_label_unverified":
+            label += " (display label)"
         vote = lambda r: r["status"] + (" (" + r["vote"] + ")" if r["vote"] else "")
         lines.append("| [" + label + "](" + row["action_url"] + ") | " +
                      markdown_text(row["proposal_type"]) + " | " + str(row["expiration_epoch"]) +
@@ -402,6 +435,10 @@ def self_test():
         pass
     else:
         raise AssertionError("Duplicate pages accepted")
+    assert title_of({"meta_json": {"body": {"title": {"@value": "Example"}}}}) == "Example"
+    assert title_of({"meta_json": '{"body":{"title":"Example"}}'}) == "Example"
+    assert display_title({"proposal_id": "a"}, {"a": "Example"}) == ("Example", "configured_display_label_unverified")
+    assert display_title({"proposal_id": "b"}, {"a": "Example"}) == (None, "unavailable")
     print("Self-tests passed")
 
 def main():
