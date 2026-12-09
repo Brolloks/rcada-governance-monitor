@@ -9,5 +9,12 @@
     "vote": "Abstain"
   },
   "freshness_hours": 26,
-  "max_tip_age_seconds": 600
+  "max_tip_age_seconds": 600,
+  "action_title_labels": {
+    "gov_action18q2lm853dj8aavxlme2ksc85vq9amxqlzxnkkzlmdvcwm7d9a9rsq0uj9yz": "Cardano Global Events 2027",
+    "gov_action1ddqf0puqav2lg3uxx2dnnj287hlnw93yvnkyj37ul764myfe4hrsq7exfux": "Mesh SDK Maintenance 2026",
+    "gov_action1kqzhzfzw6fmmxm9p3fdehllmslsf36qrvqx3n8483pw0crgl0umsq4zkrnt": "Republic Integration: Wallet & Token Management",
+    "gov_action1pkdqx3znue3fhmys936p23ftm4j5yhglkvcedk76r5nt9zl6092sqvsveqr": "Mithril Protocol continuous development and maintenance"
+  },
+  "action_title_label_note": "Display-only labels matched by exact action ID from RCADA's 2026-12-09 baseline; not independently verified anchor metadata. Never used for vote reconciliation."
 }
