@@ -2,9 +2,9 @@
 
 Public chain-derived snapshot; not a voting recommendation.
 
-Generated UTC: 2026-12-12T22:26:36+00:00
+Generated UTC: 2026-12-13T21:54:00+00:00
 
-Chain tip UTC: 2026-12-12T22:25:32+00:00 | Epoch: 673
+Chain tip UTC: 2026-12-13T21:53:36+00:00 | Epoch: 673
 
 DRep active: True | Reported expiry epoch: 689
 
