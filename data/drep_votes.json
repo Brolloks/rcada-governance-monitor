@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "network": "mainnet",
-  "generated_at_utc": "2026-12-16T17:23:31+00:00",
-  "block_hash": "dac9c2b09bd127e602c1da570a815e49179c923e2d2a9707f877d199a4f49df4",
+  "generated_at_utc": "2026-12-17T13:24:28+00:00",
+  "block_hash": "97a301ca71c51a7b897b940fc37d0c53d0a05e2594975fe87e9925b9e300e9fb",
   "votes": [
     {
       "proposal_id": "gov_action1wpjynage9uu4rg7rev2g2g2u0spvj5g3fe6lqq286m3dl5tdv47sqhysy4u",
