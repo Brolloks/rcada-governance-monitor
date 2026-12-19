@@ -2,11 +2,11 @@
 
 Public chain-derived snapshot; not a voting recommendation.
 
-Generated UTC: 2026-12-18T12:58:28+00:00
+Generated UTC: 2026-12-19T12:28:19+00:00
 
-Chain tip UTC: 2026-12-18T12:57:59+00:00 | Epoch: 674
+Chain tip UTC: 2026-12-19T12:27:58+00:00 | Epoch: 674
 
-DRep active: True | Reported expiry epoch: 689
+DRep active: True | Reported expiry epoch: 694
 
 Snapshot becomes ageing after 26 hours. Check the latest workflow run for failures; a prior successful snapshot is retained.
 
@@ -14,7 +14,7 @@ Snapshot becomes ageing after 26 hours. Check the latest workflow run for failur
 
 - active: 5
 - lifecycle review: 0
-- drep outstanding: 5
+- drep outstanding: 4
 - spo outstanding: 1
 - drep review: 0
 - spo review: 0
@@ -23,7 +23,7 @@ Snapshot becomes ageing after 26 hours. Check the latest workflow run for failur
 
 | Action | Type | Expiry epoch | Estimated boundary UTC | DRep | SPO |
 |---|---|---:|---|---|---|
-| [Cardano Global Events 2027 (display label)](https://cardanoscan.io/govAction/gov_action18q2lm853dj8aavxlme2ksc85vq9amxqlzxnkkzlmdvcwm7d9a9rsq0uj9yz) | TreasuryWithdrawals | 675 | 2026-12-20T21:44:51+00:00 | unvoted | not_applicable |
+| [Cardano Global Events 2027 (display label)](https://cardanoscan.io/govAction/gov_action18q2lm853dj8aavxlme2ksc85vq9amxqlzxnkkzlmdvcwm7d9a9rsq0uj9yz) | TreasuryWithdrawals | 675 | 2026-12-20T21:44:51+00:00 | voted (Abstain) | not_applicable |
 | [Mesh SDK Maintenance 2026 (display label)](https://cardanoscan.io/govAction/gov_action1ddqf0puqav2lg3uxx2dnnj287hlnw93yvnkyj37ul764myfe4hrsq7exfux) | TreasuryWithdrawals | 675 | 2026-12-20T21:44:51+00:00 | unvoted | not_applicable |
 | [Republic Integration: Wallet &amp; Token Management (display label)](https://cardanoscan.io/govAction/gov_action1kqzhzfzw6fmmxm9p3fdehllmslsf36qrvqx3n8483pw0crgl0umsq4zkrnt) | TreasuryWithdrawals | 677 | 2026-12-30T21:44:51+00:00 | unvoted | not_applicable |
 | [Mithril Protocol continuous development and maintenance (display label)](https://cardanoscan.io/govAction/gov_action1pkdqx3znue3fhmys936p23ftm4j5yhglkvcedk76r5nt9zl6092sqvsveqr) | TreasuryWithdrawals | 677 | 2026-12-30T21:44:51+00:00 | unvoted | not_applicable |

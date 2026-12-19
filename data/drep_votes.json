@@ -1,9 +1,23 @@
 {
   "schema_version": 1,
   "network": "mainnet",
-  "generated_at_utc": "2026-12-18T12:58:28+00:00",
-  "block_hash": "c5f278ec828c606f49de2c973f8177fd29b084ff397276b3eae60a42c0963e18",
+  "generated_at_utc": "2026-12-19T12:28:19+00:00",
+  "block_hash": "52746aa85925a7ab8bd89eb451c599be61617518426c15ba355055014df36a85",
   "votes": [
+    {
+      "proposal_id": "gov_action18q2lm853dj8aavxlme2ksc85vq9amxqlzxnkkzlmdvcwm7d9a9rsq0uj9yz",
+      "proposal_tx_hash": "3815fd9e916c8fdeb0dfde556860f4600bdd981f11a76b0bfb6b30edf9a5e947",
+      "proposal_index": 0,
+      "voter_id": "drep1yf7kjx5rlyuyzxkr4dzyccdfs8tesh29amrtcpyplu3asnqjgmdz3",
+      "voter_role": "DRep",
+      "vote": "Abstain",
+      "vote_tx_hash": "4fe286fd1a6a5254c51711204f469a077c2fbcc7e9ee2e283c09b870bd26fde0",
+      "block_time": 1797622775,
+      "block_height": 14346256,
+      "epoch_no": 674,
+      "voted_at_utc": "2026-12-18T19:39:35+00:00",
+      "meta_hash": "0dc7e97abb2ad52ed7906a0a607e2eed1e3ed8d9e6f527f386b231796b672484"
+    },
     {
       "proposal_id": "gov_action1wpjynage9uu4rg7rev2g2g2u0spvj5g3fe6lqq286m3dl5tdv47sqhysy4u",
       "proposal_tx_hash": "706449f5192f3951a3c3cb1485215c7c02c951114e75f00147d6e2dfd16d657d",
