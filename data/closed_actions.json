@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "network": "mainnet",
-  "generated_at_utc": "2026-12-20T12:34:31+00:00",
-  "block_hash": "411673ef5dfeb272c54a4c960475a520f70b4726a867a66ff74a04e3a0f946c3",
+  "generated_at_utc": "2026-12-21T15:43:15+00:00",
+  "block_hash": "d8b2fd0c0bcec493bdaa8fc0369e5d4e0feedcbdb170653753ae153bf46042d0",
   "actions": [
     {
       "proposal_id": "gov_action1q0m8z7glm9cprucwf44hdjdfra8khnakpm3hu5ueh929hvljw4aqqzuxfxz",
@@ -131,6 +131,14 @@
       "enacted_epoch": null,
       "dropped_epoch": 647,
       "expired_epoch": 646
+    },
+    {
+      "proposal_id": "gov_action18q2lm853dj8aavxlme2ksc85vq9amxqlzxnkkzlmdvcwm7d9a9rsq0uj9yz",
+      "lifecycle": "expired",
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": null,
+      "expired_epoch": 675
     },
     {
       "proposal_id": "gov_action18fd7jwa06fksmwumlcvlft8v4guvaa672qsp6xgenekvs4kmvcqsq8cqks4",
@@ -331,6 +339,14 @@
       "enacted_epoch": null,
       "dropped_epoch": 564,
       "expired_epoch": 563
+    },
+    {
+      "proposal_id": "gov_action1ddqf0puqav2lg3uxx2dnnj287hlnw93yvnkyj37ul764myfe4hrsq7exfux",
+      "lifecycle": "expired",
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": null,
+      "expired_epoch": 675
     },
     {
       "proposal_id": "gov_action1dmwlfuwm45r0x2d2d96r2kwyjv9hk6ylzmq8xpsay2xecesn6xwqqdlv55z",

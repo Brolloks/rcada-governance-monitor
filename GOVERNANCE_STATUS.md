@@ -2,9 +2,9 @@
 
 Public chain-derived snapshot; not a voting recommendation.
 
-Generated UTC: 2026-12-20T12:34:31+00:00
+Generated UTC: 2026-12-21T15:43:15+00:00
 
-Chain tip UTC: 2026-12-20T12:34:14+00:00 | Epoch: 674
+Chain tip UTC: 2026-12-21T15:42:42+00:00 | Epoch: 675
 
 DRep active: True | Reported expiry epoch: 694
 
@@ -12,7 +12,7 @@ Snapshot becomes ageing after 26 hours. Check the latest workflow run for failur
 
 ## Counts
 
-- active: 5
+- active: 3
 - lifecycle review: 0
 - drep outstanding: 3
 - spo outstanding: 1
@@ -23,11 +23,9 @@ Snapshot becomes ageing after 26 hours. Check the latest workflow run for failur
 
 | Action | Type | Expiry epoch | Estimated boundary UTC | DRep | SPO |
 |---|---|---:|---|---|---|
-| [Cardano Global Events 2027 (display label)](https://cardanoscan.io/govAction/gov_action18q2lm853dj8aavxlme2ksc85vq9amxqlzxnkkzlmdvcwm7d9a9rsq0uj9yz) | TreasuryWithdrawals | 675 | 2026-12-20T21:44:51+00:00 | voted (Abstain) | not_applicable |
-| [Mesh SDK Maintenance 2026 (display label)](https://cardanoscan.io/govAction/gov_action1ddqf0puqav2lg3uxx2dnnj287hlnw93yvnkyj37ul764myfe4hrsq7exfux) | TreasuryWithdrawals | 675 | 2026-12-20T21:44:51+00:00 | voted (No) | not_applicable |
-| [Republic Integration: Wallet &amp; Token Management (display label)](https://cardanoscan.io/govAction/gov_action1kqzhzfzw6fmmxm9p3fdehllmslsf36qrvqx3n8483pw0crgl0umsq4zkrnt) | TreasuryWithdrawals | 677 | 2026-12-30T21:44:51+00:00 | unvoted | not_applicable |
+| [Withdraw 3,120,000 ada for Republic Integration: Wallet, &amp; Token Management](https://cardanoscan.io/govAction/gov_action1kqzhzfzw6fmmxm9p3fdehllmslsf36qrvqx3n8483pw0crgl0umsq4zkrnt) | TreasuryWithdrawals | 677 | 2026-12-30T21:44:51+00:00 | unvoted | not_applicable |
 | [Mithril Protocol continuous development and maintenance (display label)](https://cardanoscan.io/govAction/gov_action1pkdqx3znue3fhmys936p23ftm4j5yhglkvcedk76r5nt9zl6092sqvsveqr) | TreasuryWithdrawals | 677 | 2026-12-30T21:44:51+00:00 | unvoted | not_applicable |
-| [gov\_action1udcsf62atz6elc3fl0a3gvtdzh62z7ztfkt0387aawg3lq02kyvsq694cc5](https://cardanoscan.io/govAction/gov_action1udcsf62atz6elc3fl0a3gvtdzh62z7ztfkt0387aawg3lq02kyvsq694cc5) | InfoAction | 679 | 2027-01-09T21:44:51+00:00 | unvoted | unvoted |
+| [2027 Net Change Limit (NCL) and Domain Spending Allocations](https://cardanoscan.io/govAction/gov_action1udcsf62atz6elc3fl0a3gvtdzh62z7ztfkt0387aawg3lq02kyvsq694cc5) | InfoAction | 679 | 2027-01-09T21:44:51+00:00 | unvoted | unvoted |
 
 Estimated start of Koios expiration epoch, derived from mainnet tip slot; verify explorer/ledger deadline. Earlier ratification possible.
 
