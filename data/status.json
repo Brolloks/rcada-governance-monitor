@@ -3,20 +3,20 @@
   "network": "mainnet",
   "label": "RCADA",
   "data_source": "https://api.koios.rest/api/v1/",
-  "generated_at_utc": "2026-12-22T14:18:43+00:00",
-  "last_successful_run": "2026-12-22T14:18:43+00:00",
-  "chain_tip_time": "2026-12-22T14:17:59+00:00",
+  "generated_at_utc": "2026-12-23T13:59:34+00:00",
+  "last_successful_run": "2026-12-23T13:59:34+00:00",
+  "chain_tip_time": "2026-12-23T13:57:41+00:00",
   "epoch": 675,
-  "block_hash": "e33bf18c86eb218b249c187d920a4c0bf626a7274fedc157c4e1385b54b44552",
-  "block_height": 14362525,
-  "observed_end_tip_hash": "e33bf18c86eb218b249c187d920a4c0bf626a7274fedc157c4e1385b54b44552",
+  "block_hash": "338fec13625332b6937519bd485b97a46faddb4e7a62862f42ee7694c9a916c9",
+  "block_height": 14366700,
+  "observed_end_tip_hash": "71212c03ad0b22c4d331a745feaa320a8a12d407bea4e4eec09df0508a8f331b",
   "complete": true,
   "validation_scope": "Koios pagination, identity, cross-reference and tip checks; not independent ledger proof",
   "freshness_hours": 26,
   "pagination": {
     "proposals": {
-      "rows": 168,
-      "reported_total": 168,
+      "rows": 169,
+      "reported_total": 169,
       "completion": "exact_count"
     },
     "DRep": {
@@ -40,9 +40,9 @@
     "id": "pool1p82vmqednsalje23mpnz9u3qt9ruj79xu83mr6p8t93fw5fcu3y"
   },
   "counts": {
-    "active": 4,
+    "active": 5,
     "lifecycle_review": 0,
-    "drep_outstanding": 4,
+    "drep_outstanding": 5,
     "spo_outstanding": 1,
     "drep_review": 0,
     "spo_review": 0

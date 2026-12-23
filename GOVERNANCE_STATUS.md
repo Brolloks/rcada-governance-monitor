@@ -2,9 +2,9 @@
 
 Public chain-derived snapshot; not a voting recommendation.
 
-Generated UTC: 2026-12-22T14:18:43+00:00
+Generated UTC: 2026-12-23T13:59:34+00:00
 
-Chain tip UTC: 2026-12-22T14:17:59+00:00 | Epoch: 675
+Chain tip UTC: 2026-12-23T13:57:41+00:00 | Epoch: 675
 
 DRep active: True | Reported expiry epoch: 694
 
@@ -12,9 +12,9 @@ Snapshot becomes ageing after 26 hours. Check the latest workflow run for failur
 
 ## Counts
 
-- active: 4
+- active: 5
 - lifecycle review: 0
-- drep outstanding: 4
+- drep outstanding: 5
 - spo outstanding: 1
 - drep review: 0
 - spo review: 0
@@ -27,6 +27,7 @@ Snapshot becomes ageing after 26 hours. Check the latest workflow run for failur
 | [Mithril Protocol continuous development and maintenance (display label)](https://cardanoscan.io/govAction/gov_action1pkdqx3znue3fhmys936p23ftm4j5yhglkvcedk76r5nt9zl6092sqvsveqr) | TreasuryWithdrawals | 677 | 2026-12-30T21:44:51+00:00 | unvoted | not_applicable |
 | [gov\_action1udcsf62atz6elc3fl0a3gvtdzh62z7ztfkt0387aawg3lq02kyvsq694cc5](https://cardanoscan.io/govAction/gov_action1udcsf62atz6elc3fl0a3gvtdzh62z7ztfkt0387aawg3lq02kyvsq694cc5) | InfoAction | 679 | 2027-01-09T21:44:51+00:00 | unvoted | unvoted |
 | [gov\_action1ugpmu8760gh6rzvugdf4kk6ae34ylgtge4esrxac9a0rrxhfze2sq9a46cv](https://cardanoscan.io/govAction/gov_action1ugpmu8760gh6rzvugdf4kk6ae34ylgtge4esrxac9a0rrxhfze2sq9a46cv) | NewConstitution | 682 | 2027-01-24T21:44:51+00:00 | unvoted | not_applicable |
+| [gov\_action1x7fdwl580t7elpy9razxtpz289g62ka42q5uhjd5z5rmnyvcdnksqeywc8p](https://cardanoscan.io/govAction/gov_action1x7fdwl580t7elpy9razxtpz289g62ka42q5uhjd5z5rmnyvcdnksqeywc8p) | TreasuryWithdrawals | 682 | 2027-01-24T21:44:51+00:00 | unvoted | not_applicable |
 
 Estimated start of Koios expiration epoch, derived from mainnet tip slot; verify explorer/ledger deadline. Earlier ratification possible.
 
