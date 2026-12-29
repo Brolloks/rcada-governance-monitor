@@ -3,13 +3,13 @@
   "network": "mainnet",
   "label": "RCADA",
   "data_source": "https://api.koios.rest/api/v1/",
-  "generated_at_utc": "2026-12-28T16:55:04+00:00",
-  "last_successful_run": "2026-12-28T16:55:04+00:00",
-  "chain_tip_time": "2026-12-28T16:54:02+00:00",
+  "generated_at_utc": "2026-12-29T15:12:22+00:00",
+  "last_successful_run": "2026-12-29T15:12:22+00:00",
+  "chain_tip_time": "2026-12-29T15:11:28+00:00",
   "epoch": 676,
-  "block_hash": "08c16a8de559e27db17aa71efea845a3a405e38d15f10e455e35286d6e6a5607",
-  "block_height": 14388493,
-  "observed_end_tip_hash": "08c16a8de559e27db17aa71efea845a3a405e38d15f10e455e35286d6e6a5607",
+  "block_hash": "589990532fea0bad175e5c7f942365f2ca906f9271e4bf0417aa5dd6cd58b7bb",
+  "block_height": 14392399,
+  "observed_end_tip_hash": "589990532fea0bad175e5c7f942365f2ca906f9271e4bf0417aa5dd6cd58b7bb",
   "complete": true,
   "validation_scope": "Koios pagination, identity, cross-reference and tip checks; not independent ledger proof",
   "freshness_hours": 26,
@@ -20,8 +20,8 @@
       "completion": "exact_count"
     },
     "DRep": {
-      "rows": 123,
-      "reported_total": 123,
+      "rows": 126,
+      "reported_total": 126,
       "completion": "exact_count"
     },
     "SPO": {
@@ -34,7 +34,7 @@
     "id": "drep1yf7kjx5rlyuyzxkr4dzyccdfs8tesh29amrtcpyplu3asnqjgmdz3",
     "active": true,
     "status": "registered",
-    "expires_epoch_no": 694
+    "expires_epoch_no": 696
   },
   "spo": {
     "id": "pool1p82vmqednsalje23mpnz9u3qt9ruj79xu83mr6p8t93fw5fcu3y"
@@ -42,7 +42,7 @@
   "counts": {
     "active": 5,
     "lifecycle_review": 0,
-    "drep_outstanding": 5,
+    "drep_outstanding": 2,
     "spo_outstanding": 1,
     "drep_review": 0,
     "spo_review": 0

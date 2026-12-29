@@ -1,9 +1,51 @@
 {
   "schema_version": 1,
   "network": "mainnet",
-  "generated_at_utc": "2026-12-28T16:55:04+00:00",
-  "block_hash": "08c16a8de559e27db17aa71efea845a3a405e38d15f10e455e35286d6e6a5607",
+  "generated_at_utc": "2026-12-29T15:12:22+00:00",
+  "block_hash": "589990532fea0bad175e5c7f942365f2ca906f9271e4bf0417aa5dd6cd58b7bb",
   "votes": [
+    {
+      "proposal_id": "gov_action1x7fdwl580t7elpy9razxtpz289g62ka42q5uhjd5z5rmnyvcdnksqeywc8p",
+      "proposal_tx_hash": "3792d77e877afd9f84851f4465844a3951a55bb55029cbc9b41507b991986ced",
+      "proposal_index": 0,
+      "voter_id": "drep1yf7kjx5rlyuyzxkr4dzyccdfs8tesh29amrtcpyplu3asnqjgmdz3",
+      "voter_role": "DRep",
+      "vote": "Yes",
+      "vote_tx_hash": "cb8cb6611f87aa67979e0325962df4139dd75a06a718ab24f46fe75ef2ce917f",
+      "block_time": 1798479072,
+      "block_height": 14388594,
+      "epoch_no": 676,
+      "voted_at_utc": "2026-12-28T17:31:12+00:00",
+      "meta_hash": "d37d784fc862abee37ca10c732a3c88b85df294c2048651908d7800bac722656"
+    },
+    {
+      "proposal_id": "gov_action1pkdqx3znue3fhmys936p23ftm4j5yhglkvcedk76r5nt9zl6092sqvsveqr",
+      "proposal_tx_hash": "0d9a034453e6629bec902c7415452bdd65425d1fb33196dbda1d26b28bfa7955",
+      "proposal_index": 0,
+      "voter_id": "drep1yf7kjx5rlyuyzxkr4dzyccdfs8tesh29amrtcpyplu3asnqjgmdz3",
+      "voter_role": "DRep",
+      "vote": "No",
+      "vote_tx_hash": "cb8cb6611f87aa67979e0325962df4139dd75a06a718ab24f46fe75ef2ce917f",
+      "block_time": 1798479072,
+      "block_height": 14388594,
+      "epoch_no": 676,
+      "voted_at_utc": "2026-12-28T17:31:12+00:00",
+      "meta_hash": "3a3d42367eccbf812db07bcbed097c5a6a6512952972e258f949146192748fe4"
+    },
+    {
+      "proposal_id": "gov_action1kqzhzfzw6fmmxm9p3fdehllmslsf36qrvqx3n8483pw0crgl0umsq4zkrnt",
+      "proposal_tx_hash": "b00571244ed277b36ca18a5b9bfffb87e098e803600d199ea7885cfc0d1f7f37",
+      "proposal_index": 0,
+      "voter_id": "drep1yf7kjx5rlyuyzxkr4dzyccdfs8tesh29amrtcpyplu3asnqjgmdz3",
+      "voter_role": "DRep",
+      "vote": "No",
+      "vote_tx_hash": "cb8cb6611f87aa67979e0325962df4139dd75a06a718ab24f46fe75ef2ce917f",
+      "block_time": 1798479072,
+      "block_height": 14388594,
+      "epoch_no": 676,
+      "voted_at_utc": "2026-12-28T17:31:12+00:00",
+      "meta_hash": "e9851130caa7f073bf998165d0638b012c78e9ed716835aae19c39de87e97a6a"
+    },
     {
       "proposal_id": "gov_action1ddqf0puqav2lg3uxx2dnnj287hlnw93yvnkyj37ul764myfe4hrsq7exfux",
       "proposal_tx_hash": "6b40978780eb15f44786329b39c947f5ff37162464ec4947dcffb55d9139adc7",
